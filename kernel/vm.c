@@ -145,7 +145,7 @@ walkaddr(pagetable_t pagetable, uint64 va)
 // Print the valid PTEs of one page-table page, then recurse.
 // level is 2 at the root and 0 at the bottom; va is the
 // first virtual address that this page-table page covers.
-static void
+void
 vmprint_walk(pagetable_t pagetable, int level, uint64 va)
 {
   for(int i = 0; i < 512; i++){
